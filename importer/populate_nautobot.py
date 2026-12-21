@@ -286,8 +286,10 @@ def export_model(app, model):
         json.loads(result.stdout.strip().splitlines()[-1])
     )
 
-    # Remove unsupported content type references.
-    changed = False
+    # Remove references to redacted Secrets Groups.
+    if app == "extras" and model == "externalintegration":
+        for record in data.get("records", []):
+            record["secrets_group"] = None
 
     for record in data.get("records", []):
         if not isinstance(record.get("content_types"), list):
