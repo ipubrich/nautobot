@@ -38,6 +38,7 @@ MODELS = [
     ("dcim", "rack"),
     ("dcim", "softwareversion"),
     ("dcim", "deviceredundancygroup"),
+    ("extras", "externalintegration"),
     ("dcim", "controller"),
     ("dcim", "controllermanageddevicegroup"),
     ("ipam", "vlangroup"),
@@ -46,6 +47,7 @@ MODELS = [
     ("dcim", "device"),
     ("dcim", "interface"),
     ("ipam", "ipaddress"),
+    
 ]
 
 
